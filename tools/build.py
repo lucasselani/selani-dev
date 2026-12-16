@@ -1,6 +1,6 @@
 """Builds the static pages of selani.dev from the app's docs.
 
-Run: python3 tools/build.py . <app>/docs/privacidade.md <app>/docs/termos.md
+Run: python3 tools/build.py docs <app>/docs/privacidade.md <app>/docs/termos.md
 (the English and Spanish files are read from the same docs folder)."""
 import markdown, pathlib, re, sys
 

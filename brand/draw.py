@@ -1,5 +1,5 @@
 """Draws the Selani Dev brand: developer icon (512) and Play header
-(4096x2304), plus the YouTube channel banner (2048x1152, one per language)
+(4096x2304, one per language), plus the YouTube channel banner (2048x1152, one per language)
 and video watermark (150x150, round).
 
 python3 brand/draw.py brand
@@ -115,14 +115,20 @@ if __name__ == '__main__':
     icon.resize((512, 512), Image.LANCZOS).save(f'{OUT}/selani-icon-512.png')
 
     # Header 4096x2304: Play crops the sides on phones, so the content is centred.
+    # One per language (pt is the layout the others are centred against).
     W, H = 4096, 2304
-    head = glow_bg(W, H, W / 2, H * 0.47, H * 0.75)
-    stars(head, 900, 7, 6, avoid=lambda x, y: abs(x - W / 2) < 1150 and abs(y - H * 0.5) < 520)
-    mark(head, W / 2 - 980, H * 0.47, 560)
-    d = ImageDraw.Draw(head)
-    d.text((W / 2 - 560, H * 0.47 - 70), 'Selani Dev', font=ImageFont.truetype(F % 'Semibold', 300), fill=(238, 232, 218), anchor='lm')
-    d.text((W / 2 - 552, H * 0.47 + 170), 'Apps simples, feitos com cuidado', font=ImageFont.truetype(F % 'Regular', 120), fill=MIST, anchor='lm')
-    head.save(f'{OUT}/selani-header-4096x2304.jpg', quality=88, optimize=True)
+    title_f = ImageFont.truetype(F % 'Semibold', 300)
+    tag_f = ImageFont.truetype(F % 'Regular', 120)
+    width = lambda t: max(title_f.getlength('Selani Dev'), tag_f.getlength(t))
+    for lang, tagline in TAGLINES.items():
+        dx = (width(TAGLINES['pt']) - width(tagline)) / 2
+        head = glow_bg(W, H, W / 2, H * 0.47, H * 0.75)
+        stars(head, 900, 7, 6, avoid=lambda x, y: abs(x - W / 2) < 1150 and abs(y - H * 0.5) < 520)
+        mark(head, W / 2 - 980 + dx, H * 0.47, 560)
+        d = ImageDraw.Draw(head)
+        d.text((W / 2 - 560 + dx, H * 0.47 - 70), 'Selani Dev', font=title_f, fill=(238, 232, 218), anchor='lm')
+        d.text((W / 2 - 552 + dx, H * 0.47 + 170), tagline, font=tag_f, fill=MIST, anchor='lm')
+        head.save(f'{OUT}/selani-header-4096x2304-{lang}.jpg', quality=88, optimize=True)
 
     # YouTube: the same scale for every language, fitted to the widest.
     k = 1.0
