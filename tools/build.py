@@ -96,10 +96,10 @@ TERMS = '<p class="muted"><a href="/luaeastros/termos/">Português</a> · <a hre
 for path, name, title, desc, lang, langs in [
     ("privacidade", policy_md, "Política de Privacidade — Lua e Astros", "Política de privacidade do app Lua e Astros.", "pt-BR", PRIV),
     ("termos", pathlib.Path(sys.argv[3]).read_text(), "Termos de Uso — Lua e Astros", "Termos de uso do app Lua e Astros.", "pt-BR", TERMS),
-    ("privacy", (docs / "privacy.en.md").read_text(), "Privacy Policy — Lua e Astros", "Privacy policy of the Lua e Astros app.", "en", PRIV),
-    ("terms", (docs / "terms.en.md").read_text(), "Terms of Use — Lua e Astros", "Terms of use of the Lua e Astros app.", "en", TERMS),
-    ("privacidad", (docs / "privacidad.es.md").read_text(), "Política de Privacidad — Lua e Astros", "Política de privacidad de la app Lua e Astros.", "es", PRIV),
-    ("terminos", (docs / "terminos.es.md").read_text(), "Términos de Uso — Lua e Astros", "Términos de uso de la app Lua e Astros.", "es", TERMS),
+    ("privacy", (docs / "privacy.en.md").read_text(), "Privacy Policy — Moon and Stars", "Privacy policy of the Moon and Stars app.", "en", PRIV),
+    ("terms", (docs / "terms.en.md").read_text(), "Terms of Use — Moon and Stars", "Terms of use of the Moon and Stars app.", "en", TERMS),
+    ("privacidad", (docs / "privacidad.es.md").read_text(), "Política de Privacidad — Luna y Astros", "Política de privacidad de la app Luna y Astros.", "es", PRIV),
+    ("terminos", (docs / "terminos.es.md").read_text(), "Términos de Uso — Luna y Astros", "Términos de uso de la app Luna y Astros.", "es", TERMS),
 ]:
     page(f"luaeastros/{path}/index.html", title,
          '<header class="top"><a href="/luaeastros/">← Lua e Astros</a></header>\n' + langs + markdown.markdown(mail(name)),
