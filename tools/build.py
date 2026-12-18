@@ -1,12 +1,12 @@
 """Builds the static pages of selani.dev from the app's docs.
 
-Run: python3 tools/build.py docs <app>/docs/legal
+Run: python3 tools/build.py docs ~/Projects/eve-apps/apps
 (reads privacy.pt.md, terms.pt.md, privacy.en.md, terms.en.md,
-privacy.es.md and terms.es.md from that folder)."""
+privacy.es.md and terms.es.md from each app's docs/legal folder)."""
 import markdown, pathlib, re, sys
 
 site = pathlib.Path(sys.argv[1])
-legal = pathlib.Path(sys.argv[2])
+apps = pathlib.Path(sys.argv[2])
 
 FOOTER = """<footer>
   Selani Dev · LUCAS SELANI DE MELO LTDA · CNPJ 69.469.248/0001-00 · Curitiba, PR<br>
@@ -43,6 +43,10 @@ page("index.html", "Selani Dev — aplicativos", """<header class="top"><strong>
 <a class="app" href="/luaeastros/">
   <img src="/assets/luaeastros-icon.png" alt="">
   <div><strong>Lua e Astros</strong><span>Fases da Lua para o hemisfério sul, horas planetárias, eclipses e planetas no céu.</span></div>
+</a>
+<a class="app" href="/nandatte/">
+  <img src="/assets/nandatte-icon.png" alt="">
+  <div><strong>Nandatte!</strong><span>Anime em japonês: cada palavra com romaji e significado, no ritmo da fala.</span></div>
 </a>
 
 <h2>Quem faz</h2>
@@ -103,20 +107,68 @@ de astronomia (Meeus). Funciona sem internet. Sem anúncios, sem conta, sem rast
 Español: <a href="/luaeastros/privacidad/">Política de privacidad</a> · <a href="/luaeastros/terminos/">Términos de uso</a></p>""",
 "Lua e Astros: fases da Lua para o hemisfério sul, horas planetárias, eclipses e planetas no céu.", "/")
 
-# Legal pages, from the app's markdown: (path, file, title, description, lang, other languages)
+page("nandatte/index.html", "Nandatte! Japonês de Anime", """<header class="top"><a href="/">← Selani Dev</a></header>
+<div class="hero">
+  <img src="/assets/nandatte-icon.png" alt="Ícone do Nandatte!">
+  <div><h1>Nandatte!</h1><p class="muted">Entenda o japonês que você ouve no anime.</p></div>
+</div>
+<p><span class="badge">Em breve no Google Play</span></p>
+<img class="banner" src="/assets/nandatte-destaque.png" alt="Nandatte!: anime em japonês, cada palavra com romaji e significado, no ritmo da fala.">
+
+<p>A legenda diz uma coisa, os personagens falam outra, numa ordem diferente. No
+Nandatte! você assiste a uma cena curta de um clipe oficial e vê, junto com a fala,
+cada palavra em japonês com a leitura e o significado embaixo, na ordem em que é dita.
+Aí fica claro por que a legenda “não bate”.</p>
+
+<h2>O que o app tem</h2>
+<ul>
+  <li><strong>Cenas de verdade:</strong> trechos curtos de clipes oficiais, tocados pelo player do YouTube, fala por fala, com a palavra atual acesa no tempo certo, estilo karaokê.</li>
+  <li><strong>Cada palavra explicada:</strong> leitura em kana, romaji, o significado naquela fala e a forma de dicionário; salve as que quiser lembrar.</li>
+  <li><strong>Ouça quantas vezes quiser:</strong> de novo desde o começo, modo lento (0,75x), repetir em loop ou só uma fala.</li>
+  <li><strong>Aprender:</strong> cartões curtos sobre o que o japonês faz diferente do português (o verbo no fim, as partículas, os honoríficos), sempre com falas reais.</li>
+  <li><strong>Cena do dia:</strong> gire a máquina de cápsulas e ganhe uma cena surpresa entre as que você ainda não viu.</li>
+  <li><strong>Visual de máquina de venda japonesa:</strong> as cenas são latinhas numa vitrine, com filtros por nível (fáceis e difíceis).</li>
+</ul>
+
+<p>Não é um curso: sem gramática formal, sem decoreba, sem prova. É para quem já
+assiste anime e quer entender o que ouve.</p>
+
+<p>Grátis e completo, sem limite diário. Sem anúncios, sem conta, sem rastreamento:
+o que você salva fica no seu aparelho.</p>
+
+<p class="muted">Os vídeos são clipes oficiais publicados no YouTube pelos detentores
+dos direitos e tocados pelo player oficial do YouTube. Os nomes e marcas dos animes
+pertencem aos seus donos. App independente, sem vínculo com o YouTube, estúdios ou
+distribuidoras.</p>
+
+<h2>Suporte</h2>
+<p>Dúvidas, sugestões ou problemas: <a href="mailto:contato@selani.dev">contato@selani.dev</a></p>
+<p><a href="/nandatte/privacidade/">Política de privacidade</a> · <a href="/nandatte/termos/">Termos de uso</a></p>
+<p class="muted">English: <a href="/nandatte/privacy/">Privacy policy</a> · <a href="/nandatte/terms/">Terms of use</a><br>
+Español: <a href="/nandatte/privacidad/">Política de privacidad</a> · <a href="/nandatte/terminos/">Términos de uso</a></p>""",
+"Nandatte!: anime em japonês, cada palavra com romaji e significado, no ritmo da fala.", "/")
+
+# Legal pages, from each app's docs/legal markdown: (slug, folder in eve-apps/apps, name in pt, en, es)
 def mail(md):
     return md.replace("**contato@selani.dev**", "[contato@selani.dev](mailto:contato@selani.dev)")
-PRIV = '<p class="muted"><a href="/luaeastros/privacidade/">Português</a> · <a href="/luaeastros/privacy/">English</a> · <a href="/luaeastros/privacidad/">Español</a></p>\n'
-TERMS = '<p class="muted"><a href="/luaeastros/termos/">Português</a> · <a href="/luaeastros/terms/">English</a> · <a href="/luaeastros/terminos/">Español</a></p>\n'
-for path, name, title, desc, lang, langs in [
-    ("privacidade", (legal / "privacy.pt.md").read_text(), "Política de Privacidade — Lua e Astros", "Política de privacidade do app Lua e Astros.", "pt-BR", PRIV),
-    ("termos", (legal / "terms.pt.md").read_text(), "Termos de Uso — Lua e Astros", "Termos de uso do app Lua e Astros.", "pt-BR", TERMS),
-    ("privacy", (legal / "privacy.en.md").read_text(), "Privacy Policy — Moon and Stars", "Privacy policy of the Moon and Stars app.", "en", PRIV),
-    ("terms", (legal / "terms.en.md").read_text(), "Terms of Use — Moon and Stars", "Terms of use of the Moon and Stars app.", "en", TERMS),
-    ("privacidad", (legal / "privacy.es.md").read_text(), "Política de Privacidad — Luna y Astros", "Política de privacidad de la app Luna y Astros.", "es", PRIV),
-    ("terminos", (legal / "terms.es.md").read_text(), "Términos de Uso — Luna y Astros", "Términos de uso de la app Luna y Astros.", "es", TERMS),
+def dot(name):  # "do app Nandatte!" needs no period after the "!"
+    return name if name.endswith("!") else name + "."
+for slug, folder, pt, en, es in [
+    ("luaeastros", "lua-e-astros", "Lua e Astros", "Moon and Stars", "Luna y Astros"),
+    ("nandatte", "anime-jp", "Nandatte!", "Nandatte!", "Nandatte!"),
 ]:
-    page(f"luaeastros/{path}/index.html", title,
-         '<header class="top"><a href="/luaeastros/">← Lua e Astros</a></header>\n' + langs + markdown.markdown(mail(name)),
-         desc, "/", lang)
+    legal = apps / folder / "docs/legal"
+    PRIV = f'<p class="muted"><a href="/{slug}/privacidade/">Português</a> · <a href="/{slug}/privacy/">English</a> · <a href="/{slug}/privacidad/">Español</a></p>\n'
+    TERMS = f'<p class="muted"><a href="/{slug}/termos/">Português</a> · <a href="/{slug}/terms/">English</a> · <a href="/{slug}/terminos/">Español</a></p>\n'
+    for path, name, title, desc, lang, langs in [
+        ("privacidade", (legal / "privacy.pt.md").read_text(), f"Política de Privacidade — {pt}", f"Política de privacidade do app {dot(pt)}", "pt-BR", PRIV),
+        ("termos", (legal / "terms.pt.md").read_text(), f"Termos de Uso — {pt}", f"Termos de uso do app {dot(pt)}", "pt-BR", TERMS),
+        ("privacy", (legal / "privacy.en.md").read_text(), f"Privacy Policy — {en}", f"Privacy policy of the {en} app.", "en", PRIV),
+        ("terms", (legal / "terms.en.md").read_text(), f"Terms of Use — {en}", f"Terms of use of the {en} app.", "en", TERMS),
+        ("privacidad", (legal / "privacy.es.md").read_text(), f"Política de Privacidad — {es}", f"Política de privacidad de la app {dot(es)}", "es", PRIV),
+        ("terminos", (legal / "terms.es.md").read_text(), f"Términos de Uso — {es}", f"Términos de uso de la app {dot(es)}", "es", TERMS),
+    ]:
+        page(f"{slug}/{path}/index.html", title,
+             f'<header class="top"><a href="/{slug}/">← {pt}</a></header>\n' + langs + markdown.markdown(mail(name)),
+             desc, "/", lang)
 print("ok")
