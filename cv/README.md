@@ -3,13 +3,15 @@
 Resume/CV of Lucas Selani, Senior Mobile Engineer (Android & Flutter) working across the stack.
 This repository treats my career history as code: versioned, structured, and compiled.
 
-## 📄 Download
+## 📄 Versions
+
+Generated locally in `dist/` by `npm run build` (not committed). The public one, the Mobile PDF, is at https://selani.dev/cv/.
 
 | Version | English | Português (BR) |
 |---|---|---|
-| **Mobile** (primary: Android/Flutter roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Mobile-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Mobile-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Mobile-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Mobile-PT-BR.docx) |
-| **Fullstack** (fullstack/backend roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-PT-BR.docx) |
-| **AI** (LLM agents / AI automation roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-AI-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-AI-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-AI-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-AI-PT-BR.docx) |
+| **Mobile** (primary: Android/Flutter roles) | [PDF](./dist/Lucas-Selani-CV-Mobile-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-Mobile-EN.docx) | [PDF](./dist/Lucas-Selani-CV-Mobile-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-Mobile-PT-BR.docx) |
+| **Fullstack** (fullstack/backend roles) | [PDF](./dist/Lucas-Selani-CV-Fullstack-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-Fullstack-EN.docx) | [PDF](./dist/Lucas-Selani-CV-Fullstack-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-Fullstack-PT-BR.docx) |
+| **AI** (LLM agents / AI automation roles) | [PDF](./dist/Lucas-Selani-CV-AI-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-AI-EN.docx) | [PDF](./dist/Lucas-Selani-CV-AI-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-AI-PT-BR.docx) |
 
 Which file to send:
 
@@ -25,7 +27,8 @@ resume/
   pt-BR/{mobile,fullstack,ai}.md
   resume.css            # PDF styling (one column, Arial, 10pt, no header/footer)
   reference.docx        # DOCX styling used by pandoc
-scripts/build.mjs       # Markdown -> HTML -> PDF (Chromium) and DOCX (pandoc), written to ../docs/cv/
+scripts/build.mjs       # Markdown -> HTML -> PDF (Chromium) and DOCX (pandoc)
+dist/                   # every version, local only (gitignored)
 linkedin.md             # every LinkedIn field, ready to copy, aligned with the CV
 ```
 

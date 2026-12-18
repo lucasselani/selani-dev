@@ -1,20 +1,23 @@
-// Builds every resume/<lang>/<persona>.md into the site, docs/cv/ at the repo
-// root (served at https://selani.dev/cv/), as PDF (Chromium) and DOCX (pandoc,
-// styled by resume/reference.docx).
+// Builds every resume/<lang>/<persona>.md into dist/ (local only, not committed)
+// as PDF (Chromium) and DOCX (pandoc, styled by resume/reference.docx), and
+// copies the Mobile PDFs to the site, docs/cv/ at the repo root (served at
+// https://selani.dev/cv/) as Lucas-Selani-CV-EN.pdf and Lucas-Selani-CV-PT-BR.pdf.
 //
 //   npm install && npx playwright install chromium
 //   npm run build
 //
 // Set CHROMIUM_PATH to use an already-installed Chromium/Chrome binary.
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import { marked } from "marked";
 import { chromium } from "playwright";
 
 const root = resolve(import.meta.dirname, "..");
 const resumeDir = join(root, "resume");
-const distDir = resolve(root, "..", "docs", "cv");
+const distDir = join(root, "dist");
+const siteDir = resolve(root, "..", "docs", "cv");
+const sitePersona = "mobile";
 const tmpDir = join(root, ".build");
 const css = readFileSync(join(resumeDir, "resume.css"), "utf8");
 
@@ -61,6 +64,7 @@ function buildDocx(markdownPath, lang, outPath) {
 }
 
 mkdirSync(distDir, { recursive: true });
+mkdirSync(siteDir, { recursive: true });
 rmSync(tmpDir, { recursive: true, force: true });
 mkdirSync(tmpDir, { recursive: true });
 
@@ -78,7 +82,12 @@ for (const lang of Object.keys(personaLabel)) {
     await page.goto(`file://${htmlPath}`);
     await page.pdf({ path: join(distDir, `${name}.pdf`), preferCSSPageSize: true, printBackground: false });
     buildDocx(markdownPath, lang, join(distDir, `${name}.docx`));
-    console.log(`built docs/cv/${name}.{pdf,docx}`);
+    console.log(`built dist/${name}.{pdf,docx}`);
+    if (persona === sitePersona) {
+      const siteName = `Lucas-Selani-CV-${lang === "en" ? "EN" : "PT-BR"}.pdf`;
+      copyFileSync(join(distDir, `${name}.pdf`), join(siteDir, siteName));
+      console.log(`  -> docs/cv/${siteName}`);
+    }
   }
 }
 
