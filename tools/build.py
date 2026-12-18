@@ -45,9 +45,35 @@ page("index.html", "Selani Dev — aplicativos", """<header class="top"><strong>
   <div><strong>Lua e Astros</strong><span>Fases da Lua para o hemisfério sul, horas planetárias, eclipses e planetas no céu.</span></div>
 </a>
 
+<h2>Quem faz</h2>
+<p>Lucas Selani, engenheiro mobile sênior (Android e Flutter). <a href="/cv/">Currículo</a></p>
+
 <h2>Contato</h2>
 <p><a href="mailto:contato@selani.dev">contato@selani.dev</a></p>""",
 "Selani Dev: desenvolvimento de aplicativos.", "/")
+
+# Resume: the files come from cv/ (cd cv && npm run build), this is only the page that lists them
+def cv_row(label, persona):
+    links = " · ".join(
+        f'<a href="/cv/Lucas-Selani-CV-{persona}-{lang}.{ext}">{ext.upper()}</a>'
+        for lang in ("EN", "PT-BR") for ext in ("pdf", "docx")
+    ).split(" · ")
+    return f"<tr><th>{label}</th><td>{links[0]} · {links[1]}</td><td>{links[2]} · {links[3]}</td></tr>"
+page("cv/index.html", "Lucas Selani — Currículo / Résumé", f"""<header class="top"><a href="/">← Selani Dev</a></header>
+<h1>Lucas Selani</h1>
+<p class="muted">Senior Mobile Engineer · Android &amp; Flutter · Fullstack with Rust, Java and Go<br>
+Engenheiro Mobile Sênior · Android e Flutter · Fullstack com Rust, Java e Go</p>
+
+<h2>Currículo / Résumé</h2>
+<table class="cv">
+<tr><th></th><td>English</td><td>Português</td></tr>
+{cv_row("Mobile", "Mobile")}
+{cv_row("Fullstack", "Fullstack")}
+{cv_row("AI", "AI")}
+</table>
+
+<p><a href="https://linkedin.com/in/lucasselani">LinkedIn</a> · <a href="https://github.com/lucasselani">GitHub</a> · <a href="mailto:selani.lucas@gmail.com">selani.lucas@gmail.com</a></p>""",
+"Currículo de Lucas Selani, engenheiro mobile sênior (Android e Flutter). Résumé of Lucas Selani, Senior Mobile Engineer.", "/")
 
 # App page
 page("luaeastros/index.html", "Lua e Astros: Fases e Horas", """<header class="top"><a href="/">← Selani Dev</a></header>

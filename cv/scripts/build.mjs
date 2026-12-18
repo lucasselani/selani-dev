@@ -1,5 +1,6 @@
-// Builds every resume/<lang>/<persona>.md into dist/ as PDF (Chromium) and
-// DOCX (pandoc, styled by resume/reference.docx).
+// Builds every resume/<lang>/<persona>.md into the site, docs/cv/ at the repo
+// root (served at https://selani.dev/cv/), as PDF (Chromium) and DOCX (pandoc,
+// styled by resume/reference.docx).
 //
 //   npm install && npx playwright install chromium
 //   npm run build
@@ -13,7 +14,7 @@ import { chromium } from "playwright";
 
 const root = resolve(import.meta.dirname, "..");
 const resumeDir = join(root, "resume");
-const distDir = join(root, "dist");
+const distDir = resolve(root, "..", "docs", "cv");
 const tmpDir = join(root, ".build");
 const css = readFileSync(join(resumeDir, "resume.css"), "utf8");
 
@@ -77,7 +78,7 @@ for (const lang of Object.keys(personaLabel)) {
     await page.goto(`file://${htmlPath}`);
     await page.pdf({ path: join(distDir, `${name}.pdf`), preferCSSPageSize: true, printBackground: false });
     buildDocx(markdownPath, lang, join(distDir, `${name}.docx`));
-    console.log(`built dist/${name}.{pdf,docx}`);
+    console.log(`built docs/cv/${name}.{pdf,docx}`);
   }
 }
 

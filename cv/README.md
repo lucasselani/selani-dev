@@ -7,9 +7,9 @@ This repository treats my career history as code: versioned, structured, and com
 
 | Version | English | Português (BR) |
 |---|---|---|
-| **Mobile** (primary: Android/Flutter roles) | [PDF](./dist/Lucas-Selani-CV-Mobile-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-Mobile-EN.docx) | [PDF](./dist/Lucas-Selani-CV-Mobile-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-Mobile-PT-BR.docx) |
-| **Fullstack** (fullstack/backend roles) | [PDF](./dist/Lucas-Selani-CV-Fullstack-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-Fullstack-EN.docx) | [PDF](./dist/Lucas-Selani-CV-Fullstack-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-Fullstack-PT-BR.docx) |
-| **AI** (LLM agents / AI automation roles) | [PDF](./dist/Lucas-Selani-CV-AI-EN.pdf) · [DOCX](./dist/Lucas-Selani-CV-AI-EN.docx) | [PDF](./dist/Lucas-Selani-CV-AI-PT-BR.pdf) · [DOCX](./dist/Lucas-Selani-CV-AI-PT-BR.docx) |
+| **Mobile** (primary: Android/Flutter roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Mobile-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Mobile-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Mobile-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Mobile-PT-BR.docx) |
+| **Fullstack** (fullstack/backend roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-Fullstack-PT-BR.docx) |
+| **AI** (LLM agents / AI automation roles) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-AI-EN.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-AI-EN.docx) | [PDF](https://selani.dev/cv/Lucas-Selani-CV-AI-PT-BR.pdf) · [DOCX](https://selani.dev/cv/Lucas-Selani-CV-AI-PT-BR.docx) |
 
 Which file to send:
 
@@ -25,10 +25,8 @@ resume/
   pt-BR/{mobile,fullstack,ai}.md
   resume.css            # PDF styling (one column, Arial, 10pt, no header/footer)
   reference.docx        # DOCX styling used by pandoc
-scripts/build.mjs       # Markdown -> HTML -> PDF (Chromium) and DOCX (pandoc)
-dist/                   # generated files (committed)
+scripts/build.mjs       # Markdown -> HTML -> PDF (Chromium) and DOCX (pandoc), written to ../docs/cv/
 linkedin.md             # every LinkedIn field, ready to copy, aligned with the CV
-cv.md, cv.pt-BR.md, cv.pdf, cv.pt-BR.pdf, style.css   # previous version, kept as backup
 ```
 
 ## 🚀 How to Build
@@ -41,8 +39,6 @@ npx playwright install chromium   # or set CHROMIUM_PATH to an existing Chrome/C
 npm run build
 ```
 
-The old flow (VS Code + Markdown PDF on `cv.md`) still works for the backup files, but its PDFs embed Type3 fonts and merge the job title, date and company lines into one line of text, which is worse for ATS parsing.
-
 ---
 
-_Last Update: October 2026_
+_Last Update: December 2026_
