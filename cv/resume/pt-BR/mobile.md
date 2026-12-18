@@ -8,7 +8,7 @@ selani.lucas@gmail.com · +55 35 99834-6484 · [linkedin.com/in/lucasselani](htt
 
 ## Resumo
 
-Engenheiro Mobile Sênior com mais de 9 anos desenvolvendo software: 6 anos entregando apps Flutter em fintech (mais de 10 milhões de usuários) e identidade digital (mais de 200 mil usuários ativos), além de Android nativo (Kotlin/Java). Atuo em toda a stack. Na Will Bank, construí os microsserviços em Rust por trás dos fluxos de segurança do app e um sistema de Server-Driven UI (SDUI) que transformou um ciclo de release de duas semanas em uma mudança instantânea no backend. Na Unico, arquitetei um super-app Flutter modular e seu Design System, e depois passei um ano em backend Go e web React.
+Engenheiro Mobile Sênior com mais de 9 anos desenvolvendo software: 6 anos entregando apps Flutter em fintech (mais de 10 milhões de usuários) e identidade digital (mais de 200 mil usuários ativos), além de Android nativo (Kotlin/Java). Atuo em toda a stack. Hoje desenvolvo em Flutter o app de prescrição eletrônica e o super-app de serviços do Conselho Federal de Medicina. Na Will Bank, construí os microsserviços em Rust por trás dos fluxos de segurança do app e um sistema de Server-Driven UI (SDUI) que transformou um ciclo de release de duas semanas em uma mudança instantânea no backend. Na Unico, arquitetei um super-app Flutter modular e seu Design System, e depois passei um ano em backend Go e web React.
 
 ## Habilidades
 
@@ -21,9 +21,17 @@ Engenheiro Mobile Sênior com mais de 9 anos desenvolvendo software: 6 anos entr
 
 ## Experiência Profissional
 
-### Engenheiro de Software Sênior — Autônomo | Jul 2026 – Atual
+### Desenvolvedor Flutter Sênior — ED Soluções Tecnológicas | Out 2026 – Atual
 
-- Construo projetos de automação com IA: uma operação de conteúdo para YouTube conduzida por agentes, com jobs do Claude Code, scripts e documentação para pesquisa de nicho, roteiro, narração e geração de vídeo.
+_Consultoria de software · PJ alocado no Conselho Federal de Medicina (CFM)._
+
+- Desenvolvo em **Flutter** o app de **prescrição eletrônica** do CFM, com o qual os médicos emitem receitas digitais.
+- Desenvolvo o **super-app de portal de serviços** do CFM, que reúne em um só app todos os serviços oferecidos pelo conselho.
+- Stack: Flutter, Dart.
+
+### Engenheiro de Software Sênior — Autônomo | Jul 2026 – Set 2026
+
+- Construí projetos de automação com IA: uma operação de conteúdo para YouTube conduzida por agentes, com jobs do Claude Code, scripts e documentação para pesquisa de nicho, roteiro, narração e geração de vídeo.
 
 ### Engenheiro de Software Sênior — Will Bank | Nov 2024 – Jul 2026
 

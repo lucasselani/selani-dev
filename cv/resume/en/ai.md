@@ -8,7 +8,7 @@ selani.lucas@gmail.com · +55 35 99834-6484 · [linkedin.com/in/lucasselani](htt
 
 ## Summary
 
-Senior Software Engineer with 9+ years of production experience in fintech (10M+ users) and digital identity (200k+ active users), now building LLM agent pipelines. Built Darkrunner, a TypeScript multi-agent system that produced and published full YouTube videos with no human input, and runs an AI content operation on Claude Code. Brings production engineering to AI work: Rust, Java and Go microservices on AWS, Flutter and Android apps, CI/CD and observability.
+Senior Software Engineer with 9+ years of production experience in fintech (10M+ users) and digital identity (200k+ active users), who also builds LLM agent pipelines. Built Darkrunner, a TypeScript multi-agent system that produced and published full YouTube videos with no human input, and ran an AI content operation on Claude Code. Currently a Senior Flutter Developer on the Federal Council of Medicine's apps. Brings production engineering to AI work: Rust, Java and Go microservices on AWS, Flutter and Android apps, CI/CD and observability.
 
 ## Skills
 
@@ -28,9 +28,17 @@ Senior Software Engineer with 9+ years of production experience in fintech (10M+
 
 ## Experience
 
-### Senior Software Engineer — Independent | Jul 2026 – Present
+### Senior Flutter Developer — ED Soluções Tecnológicas | Oct 2026 – Present
 
-- Running an AI-driven YouTube content operation built on **Claude Code**: agent jobs, scripts and documentation that research niches, write scripts, generate narration and video assets, and package each upload.
+_Software consultancy · Contractor allocated to the Federal Council of Medicine (CFM), Brazil's national medical regulator._
+
+- Developing the CFM's **electronic prescription** app in **Flutter**, which physicians use to issue digital prescriptions.
+- Developing the CFM's **services super-app**, which brings every service the council offers into a single app.
+- Stack: Flutter, Dart.
+
+### Senior Software Engineer — Independent | Jul 2026 – Sep 2026
+
+- Ran an AI-driven YouTube content operation built on **Claude Code**: agent jobs, scripts and documentation that researched niches, wrote scripts, generated narration and video assets, and packaged each upload.
 
 ### Senior Software Engineer — Will Bank | Nov 2024 – Jul 2026
 

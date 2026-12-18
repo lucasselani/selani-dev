@@ -8,7 +8,7 @@ selani.lucas@gmail.com · +55 35 99834-6484 · [linkedin.com/in/lucasselani](htt
 
 ## Summary
 
-Senior Software Engineer with 9+ years building products end to end in fintech (10M+ users) and digital identity (200k+ active users). Writes backend services in Rust, Java and Go on AWS with PostgreSQL, and the mobile and web clients that use them in Flutter, native Android and React. At Will Bank, built a full-stack Server-Driven UI (SDUI) system that turned a two-week release cycle into an instant backend change, and migrated a legacy Java service to Rust.
+Senior Software Engineer with 9+ years building products end to end in fintech (10M+ users) and digital identity (200k+ active users). Writes backend services in Rust, Java and Go on AWS with PostgreSQL, and the mobile and web clients that use them in Flutter, native Android and React. At Will Bank, built a full-stack Server-Driven UI (SDUI) system that turned a two-week release cycle into an instant backend change, and migrated a legacy Java service to Rust. Currently builds the Federal Council of Medicine's electronic prescription app and services super-app in Flutter.
 
 ## Skills
 
@@ -20,9 +20,17 @@ Senior Software Engineer with 9+ years building products end to end in fintech (
 
 ## Experience
 
-### Senior Software Engineer — Independent | Jul 2026 – Present
+### Senior Flutter Developer — ED Soluções Tecnológicas | Oct 2026 – Present
 
-- Building AI automation projects: an agent-driven YouTube content operation that uses Claude Code jobs, scripts and documentation for niche research, scripting, narration and video generation.
+_Software consultancy · Contractor allocated to the Federal Council of Medicine (CFM), Brazil's national medical regulator._
+
+- Developing the CFM's **electronic prescription** app in **Flutter**, which physicians use to issue digital prescriptions.
+- Developing the CFM's **services super-app**, which brings every service the council offers into a single app.
+- Stack: Flutter, Dart.
+
+### Senior Software Engineer — Independent | Jul 2026 – Sep 2026
+
+- Built AI automation projects: an agent-driven YouTube content operation that used Claude Code jobs, scripts and documentation for niche research, scripting, narration and video generation.
 
 ### Senior Software Engineer — Will Bank | Nov 2024 – Jul 2026
 

@@ -8,7 +8,7 @@ selani.lucas@gmail.com · +55 35 99834-6484 · [linkedin.com/in/lucasselani](htt
 
 ## Summary
 
-Senior Mobile Engineer with 9+ years building software: 6 years shipping Flutter apps in fintech (10M+ users) and digital identity (200k+ active users), on top of native Android (Kotlin/Java). Works across the stack. At Will Bank, built the Rust microservices behind the app's security flows and a Server-Driven UI (SDUI) system that turned a two-week release cycle into an instant backend change. At Unico, architected a modular Flutter super-app and its Design System, then spent a year on Go backend and React web.
+Senior Mobile Engineer with 9+ years building software: 6 years shipping Flutter apps in fintech (10M+ users) and digital identity (200k+ active users), on top of native Android (Kotlin/Java). Works across the stack. Currently builds the Federal Council of Medicine's electronic prescription app and services super-app in Flutter. At Will Bank, built the Rust microservices behind the app's security flows and a Server-Driven UI (SDUI) system that turned a two-week release cycle into an instant backend change. At Unico, architected a modular Flutter super-app and its Design System, then spent a year on Go backend and React web.
 
 ## Skills
 
@@ -21,9 +21,17 @@ Senior Mobile Engineer with 9+ years building software: 6 years shipping Flutter
 
 ## Experience
 
-### Senior Software Engineer — Independent | Jul 2026 – Present
+### Senior Flutter Developer — ED Soluções Tecnológicas | Oct 2026 – Present
 
-- Building AI automation projects: an agent-driven YouTube content operation that uses Claude Code jobs, scripts and documentation for niche research, scripting, narration and video generation.
+_Software consultancy · Contractor allocated to the Federal Council of Medicine (CFM), Brazil's national medical regulator._
+
+- Developing the CFM's **electronic prescription** app in **Flutter**, which physicians use to issue digital prescriptions.
+- Developing the CFM's **services super-app**, which brings every service the council offers into a single app.
+- Stack: Flutter, Dart.
+
+### Senior Software Engineer — Independent | Jul 2026 – Sep 2026
+
+- Built AI automation projects: an agent-driven YouTube content operation that used Claude Code jobs, scripts and documentation for niche research, scripting, narration and video generation.
 
 ### Senior Software Engineer — Will Bank | Nov 2024 – Jul 2026
 

@@ -16,7 +16,7 @@ Copie cada bloco para o campo indicado. A ordem segue o LinkedIn: topo do perfil
 | First name | Lucas |
 | Last name | Selani |
 | Headline | ver abaixo |
-| Current position | Self-employed (a posição da seção 3.1) |
+| Current position | ED Soluções Tecnológicas (a posição da seção 3.1) |
 | Education (show in intro) | Inatel |
 | Country/Region | Brazil |
 | City | Belo Horizonte, Minas Gerais |
@@ -55,7 +55,9 @@ What I've built:
 
 • Unico (digital identity, 200k+ active users): architected a multi-module Flutter super-app with facial biometrics and digital documents, its Core Module and the Design System used by every module, plus CI/CD, a weekly release train and on-call alerting with New Relic and incident.io. In my final year I worked 6 months on Go backend and 6 months on React web.
 
-• Darkrunner: a TypeScript multi-agent pipeline that, given a channel name, wrote, narrated, edited and uploaded full YouTube videos with no human input, up to 15 videos a day across 5 channels. Today I run an AI content operation on Claude Code.
+• Darkrunner: a TypeScript multi-agent pipeline that, given a channel name, wrote, narrated, edited and uploaded full YouTube videos with no human input, up to 15 videos a day across 5 channels.
+
+• Today: Senior Flutter Developer at ED Soluções Tecnológicas, building the Federal Council of Medicine's (CFM) electronic prescription app for physicians and its services super-app.
 
 I write RFCs and ADRs, care about observability (Datadog, New Relic, PostHog, Mixpanel) and like owning a feature from the API contract to the UI.
 
@@ -76,11 +78,36 @@ Em cada posição, em **Skills** o LinkedIn aceita até 5. Use exatamente os nom
 
 | Campo | Valor |
 |---|---|
+| Title | Senior Flutter Developer |
+| Employment type | Contract |
+| Company or organization | ED Soluções Tecnológicas |
+| I am currently working in this role | ✅ |
+| Start date | Oct 2026 |
+| Location | Belo Horizonte, Minas Gerais, Brazil |
+| Location type | Remote `[conferir]` |
+| Skills | Flutter · Dart · Mobile Application Development · Android · iOS Development |
+
+**Description** (2.000)
+
+```
+Contractor allocated to the Federal Council of Medicine (CFM), Brazil's national medical regulator.
+
+• Developing the CFM's electronic prescription app in Flutter, which physicians use to issue digital prescriptions.
+• Developing the CFM's services super-app, which brings every service the council offers into a single app.
+
+Stack: Flutter · Dart
+```
+
+### 3.2 Autônomo (encerrada)
+
+| Campo | Valor |
+|---|---|
 | Title | Senior Software Engineer |
 | Employment type | Self-employed |
 | Company or organization | Self-employed |
-| I am currently working in this role | ✅ |
+| I am currently working in this role | ⬜ |
 | Start date | Jul 2026 |
+| End date | Sep 2026 |
 | Location | Belo Horizonte, Minas Gerais, Brazil |
 | Location type | Remote |
 | Skills | AI Agents · Large Language Models (LLM) · TypeScript · Automation · Prompt Engineering |
@@ -90,15 +117,13 @@ Em cada posição, em **Skills** o LinkedIn aceita até 5. Use exatamente os nom
 ```
 Building AI automation projects after the closure of Will Bank's engineering department.
 
-• Running an AI-driven YouTube content operation built on Claude Code: agent jobs, scripts and documentation that research niches, write scripts, generate narration and video assets, and package each upload.
+• Ran an AI-driven YouTube content operation built on Claude Code: agent jobs, scripts and documentation that researched niches, wrote scripts, generated narration and video assets, and packaged each upload.
 • Previously built Darkrunner, a TypeScript/Node.js multi-agent video pipeline (see Projects).
-
-Open to senior mobile, fullstack and backend roles (remote, US/Brazil/Europe time zones).
 
 Stack: Claude Code · LLM agents · TypeScript · Node.js · Playwright · Remotion · FFmpeg
 ```
 
-### 3.2 Will Bank
+### 3.3 Will Bank
 
 | Campo | Valor |
 |---|---|
@@ -125,7 +150,7 @@ Fintech with 10M+ users. Fraud Prevention squad, working across mobile and backe
 Stack: Flutter · Dart · Rust · Java · JavaScript · AWS · PostgreSQL · Server-Driven UI · GrowthBook · Datadog · PostHog
 ```
 
-### 3.3 Unico IDtech (duas posições na mesma empresa)
+### 3.4 Unico IDtech (duas posições na mesma empresa)
 
 Cadastre como duas posições na mesma empresa. O LinkedIn agrupa e mostra a promoção.
 
@@ -178,7 +203,7 @@ Mobile developer on Unico's Flutter app (digital identity). Promoted to Senior S
 Stack: Flutter · Dart · Firebase · Segment · CI/CD · Google Cloud Platform (GCP)
 ```
 
-### 3.4 Toodoo
+### 3.5 Toodoo
 
 | Campo | Valor |
 |---|---|
@@ -198,7 +223,7 @@ Agency projects for enterprise clients.
 • Built a native Android app from scratch for Wooza (phone carrier portability).
 ```
 
-### 3.5 Inatel Competence Center (ICC)
+### 3.6 Inatel Competence Center (ICC)
 
 | Campo | Valor |
 |---|---|
@@ -351,6 +376,8 @@ O que construí:
 • Unico (identidade digital, 200 mil+ usuários ativos): arquitetei um super-app Flutter multimódulo com biometria facial e documentos digitais, o Módulo Core e o Design System usados por todos os módulos, além de CI/CD, trem de releases semanal e alertas de plantão com New Relic e incident.io. No último ano, trabalhei 6 meses com backend em Go e 6 meses com web em React.
 
 • Darkrunner: pipeline multiagentes em TypeScript que, a partir do nome de um canal, escrevia, narrava, editava e publicava vídeos completos no YouTube sem intervenção humana, chegando a 15 vídeos por dia em 5 canais.
+
+• Hoje: Desenvolvedor Flutter Sênior na ED Soluções Tecnológicas, desenvolvendo o app de prescrição eletrônica para os médicos e o super-app de portal de serviços do Conselho Federal de Medicina (CFM).
 
 Stack: Flutter · Dart · Android (Kotlin, Java) · Rust · Java · Go · TypeScript/Node.js · React · AWS · GCP · PostgreSQL · Redis · Docker · Kubernetes · Terraform · CI/CD · Agentes de LLM
 
