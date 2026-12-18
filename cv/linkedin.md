@@ -98,32 +98,7 @@ Contractor allocated to the Federal Council of Medicine (CFM), Brazil's national
 Stack: Flutter · Dart
 ```
 
-### 3.2 Autônomo (encerrada)
-
-| Campo | Valor |
-|---|---|
-| Title | Senior Software Engineer |
-| Employment type | Self-employed |
-| Company or organization | Self-employed |
-| I am currently working in this role | ⬜ |
-| Start date | Jul 2026 |
-| End date | Sep 2026 |
-| Location | Belo Horizonte, Minas Gerais, Brazil |
-| Location type | Remote |
-| Skills | AI Agents · Large Language Models (LLM) · TypeScript · Automation · Prompt Engineering |
-
-**Description** (2.000)
-
-```
-Building AI automation projects after the closure of Will Bank's engineering department.
-
-• Ran an AI-driven YouTube content operation built on Claude Code: agent jobs, scripts and documentation that researched niches, wrote scripts, generated narration and video assets, and packaged each upload.
-• Previously built Darkrunner, a TypeScript/Node.js multi-agent video pipeline (see Projects).
-
-Stack: Claude Code · LLM agents · TypeScript · Node.js · Playwright · Remotion · FFmpeg
-```
-
-### 3.3 Will Bank
+### 3.2 Will Bank
 
 | Campo | Valor |
 |---|---|
@@ -150,7 +125,7 @@ Fintech with 10M+ users. Fraud Prevention squad, working across mobile and backe
 Stack: Flutter · Dart · Rust · Java · JavaScript · AWS · PostgreSQL · Server-Driven UI · GrowthBook · Datadog · PostHog
 ```
 
-### 3.4 Unico IDtech (duas posições na mesma empresa)
+### 3.3 Unico IDtech (duas posições na mesma empresa)
 
 Cadastre como duas posições na mesma empresa. O LinkedIn agrupa e mostra a promoção.
 
@@ -203,7 +178,7 @@ Mobile developer on Unico's Flutter app (digital identity). Promoted to Senior S
 Stack: Flutter · Dart · Firebase · Segment · CI/CD · Google Cloud Platform (GCP)
 ```
 
-### 3.5 Toodoo
+### 3.4 Toodoo
 
 | Campo | Valor |
 |---|---|
@@ -223,7 +198,7 @@ Agency projects for enterprise clients.
 • Built a native Android app from scratch for Wooza (phone carrier portability).
 ```
 
-### 3.6 Inatel Competence Center (ICC)
+### 3.5 Inatel Competence Center (ICC)
 
 | Campo | Valor |
 |---|---|

@@ -8,7 +8,7 @@ selani.lucas@gmail.com · +55 35 99834-6484 · [linkedin.com/in/lucasselani](htt
 
 ## Resumo
 
-Engenheiro de Software Sênior com mais de 9 anos de experiência em produção em fintech (mais de 10 milhões de usuários) e identidade digital (mais de 200 mil usuários ativos), que também constrói pipelines com agentes de LLM. Criei o Darkrunner, um sistema multiagentes em TypeScript que produzia e publicava vídeos completos no YouTube sem intervenção humana, e operei uma produção de conteúdo com IA sobre o Claude Code. Hoje sou Desenvolvedor Flutter Sênior nos apps do Conselho Federal de Medicina. Levo engenharia de produção para o trabalho com IA: microsserviços em Rust, Java e Go na AWS, apps Flutter e Android, CI/CD e observabilidade.
+Engenheiro de Software Sênior com mais de 9 anos de experiência em produção em fintech (mais de 10 milhões de usuários) e identidade digital (mais de 200 mil usuários ativos), que também constrói pipelines com agentes de LLM. Criei o Darkrunner, um sistema multiagentes em TypeScript que produzia e publicava vídeos completos no YouTube sem intervenção humana. Hoje sou Desenvolvedor Flutter Sênior nos apps do Conselho Federal de Medicina. Levo engenharia de produção para o trabalho com IA: microsserviços em Rust, Java e Go na AWS, apps Flutter e Android, CI/CD e observabilidade.
 
 ## Habilidades
 
@@ -35,10 +35,6 @@ _Consultoria de software · PJ alocado no Conselho Federal de Medicina (CFM)._
 - Desenvolvo em **Flutter** o app de **prescrição eletrônica** do CFM, com o qual os médicos emitem receitas digitais.
 - Desenvolvo o **super-app de portal de serviços** do CFM, que reúne em um só app todos os serviços oferecidos pelo conselho.
 - Stack: Flutter, Dart.
-
-### Engenheiro de Software Sênior — Autônomo | Jul 2026 – Set 2026
-
-- Operei uma produção de conteúdo para YouTube conduzida por IA sobre o **Claude Code**: jobs de agentes, scripts e documentação que pesquisavam nichos, escreviam roteiros, geravam narração e assets de vídeo e preparavam cada upload.
 
 ### Engenheiro de Software Sênior — Will Bank | Nov 2024 – Jul 2026
 

@@ -28,10 +28,6 @@ _Consultoria de software · PJ alocado no Conselho Federal de Medicina (CFM)._
 - Desenvolvo o **super-app de portal de serviços** do CFM, que reúne em um só app todos os serviços oferecidos pelo conselho.
 - Stack: Flutter, Dart.
 
-### Engenheiro de Software Sênior — Autônomo | Jul 2026 – Set 2026
-
-- Construí projetos de automação com IA: uma operação de conteúdo para YouTube conduzida por agentes, com jobs do Claude Code, scripts e documentação para pesquisa de nicho, roteiro, narração e geração de vídeo.
-
 ### Engenheiro de Software Sênior — Will Bank | Nov 2024 – Jul 2026
 
 _Fintech com mais de 10 milhões de usuários · Prevenção a Fraudes · Remoto · Departamento de engenharia encerrado em jul/2026._

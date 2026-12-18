@@ -29,10 +29,6 @@ _Software consultancy · Contractor allocated to the Federal Council of Medicine
 - Developing the CFM's **services super-app**, which brings every service the council offers into a single app.
 - Stack: Flutter, Dart.
 
-### Senior Software Engineer — Independent | Jul 2026 – Sep 2026
-
-- Built AI automation projects: an agent-driven YouTube content operation that used Claude Code jobs, scripts and documentation for niche research, scripting, narration and video generation.
-
 ### Senior Software Engineer — Will Bank | Nov 2024 – Jul 2026
 
 _Fintech with 10M+ users · Fraud Prevention · Remote · Engineering department closed in Jul 2026._
