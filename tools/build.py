@@ -1,11 +1,12 @@
 """Builds the static pages of selani.dev from the app's docs.
 
-Run: python3 tools/build.py docs <app>/docs/privacidade.md <app>/docs/termos.md
-(the English and Spanish files are read from the same docs folder)."""
+Run: python3 tools/build.py docs <app>/docs/legal
+(reads privacy.pt.md, terms.pt.md, privacy.en.md, terms.en.md,
+privacy.es.md and terms.es.md from that folder)."""
 import markdown, pathlib, re, sys
 
 site = pathlib.Path(sys.argv[1])
-policy_md = pathlib.Path(sys.argv[2]).read_text()
+legal = pathlib.Path(sys.argv[2])
 
 FOOTER = """<footer>
   Selani Dev · LUCAS SELANI DE MELO LTDA · CNPJ 69.469.248/0001-00 · Curitiba, PR<br>
@@ -87,19 +88,18 @@ de astronomia (Meeus). Funciona sem internet. Sem anúncios, sem conta, sem rast
 Español: <a href="/luaeastros/privacidad/">Política de privacidad</a> · <a href="/luaeastros/terminos/">Términos de uso</a></p>""",
 "Lua e Astros: fases da Lua para o hemisfério sul, horas planetárias, eclipses e planetas no céu.", "/")
 
-# Legal pages, from the app's markdown: (path, file, title, back link, description, lang, other languages)
-docs = pathlib.Path(sys.argv[2]).parent
+# Legal pages, from the app's markdown: (path, file, title, description, lang, other languages)
 def mail(md):
     return md.replace("**contato@selani.dev**", "[contato@selani.dev](mailto:contato@selani.dev)")
 PRIV = '<p class="muted"><a href="/luaeastros/privacidade/">Português</a> · <a href="/luaeastros/privacy/">English</a> · <a href="/luaeastros/privacidad/">Español</a></p>\n'
 TERMS = '<p class="muted"><a href="/luaeastros/termos/">Português</a> · <a href="/luaeastros/terms/">English</a> · <a href="/luaeastros/terminos/">Español</a></p>\n'
 for path, name, title, desc, lang, langs in [
-    ("privacidade", policy_md, "Política de Privacidade — Lua e Astros", "Política de privacidade do app Lua e Astros.", "pt-BR", PRIV),
-    ("termos", pathlib.Path(sys.argv[3]).read_text(), "Termos de Uso — Lua e Astros", "Termos de uso do app Lua e Astros.", "pt-BR", TERMS),
-    ("privacy", (docs / "privacy.en.md").read_text(), "Privacy Policy — Moon and Stars", "Privacy policy of the Moon and Stars app.", "en", PRIV),
-    ("terms", (docs / "terms.en.md").read_text(), "Terms of Use — Moon and Stars", "Terms of use of the Moon and Stars app.", "en", TERMS),
-    ("privacidad", (docs / "privacidad.es.md").read_text(), "Política de Privacidad — Luna y Astros", "Política de privacidad de la app Luna y Astros.", "es", PRIV),
-    ("terminos", (docs / "terminos.es.md").read_text(), "Términos de Uso — Luna y Astros", "Términos de uso de la app Luna y Astros.", "es", TERMS),
+    ("privacidade", (legal / "privacy.pt.md").read_text(), "Política de Privacidade — Lua e Astros", "Política de privacidade do app Lua e Astros.", "pt-BR", PRIV),
+    ("termos", (legal / "terms.pt.md").read_text(), "Termos de Uso — Lua e Astros", "Termos de uso do app Lua e Astros.", "pt-BR", TERMS),
+    ("privacy", (legal / "privacy.en.md").read_text(), "Privacy Policy — Moon and Stars", "Privacy policy of the Moon and Stars app.", "en", PRIV),
+    ("terms", (legal / "terms.en.md").read_text(), "Terms of Use — Moon and Stars", "Terms of use of the Moon and Stars app.", "en", TERMS),
+    ("privacidad", (legal / "privacy.es.md").read_text(), "Política de Privacidad — Luna y Astros", "Política de privacidad de la app Luna y Astros.", "es", PRIV),
+    ("terminos", (legal / "terms.es.md").read_text(), "Términos de Uso — Luna y Astros", "Términos de uso de la app Luna y Astros.", "es", TERMS),
 ]:
     page(f"luaeastros/{path}/index.html", title,
          '<header class="top"><a href="/luaeastros/">← Lua e Astros</a></header>\n' + langs + markdown.markdown(mail(name)),
